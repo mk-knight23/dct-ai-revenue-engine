@@ -1,0 +1,5 @@
+{
+  "buildCommand": "cd command-center && npm install && npm run build",
+  "outputDirectory": "command-center/dist",
+  "framework": "vite"
+}
