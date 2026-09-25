@@ -1,11 +1,11 @@
 # Dream Come True (DCT) — Live Deployment Links & Access Matrix
 
 ## 1. Primary Live Environments
-- **DCT AI Revenue Command Center (Web Application)**:
-  - Local Interactive URL: `http://localhost:5173` (Vite dev server)
-  - Production Staging URL: `https://dct-ai-revenue.vercel.app` (or Vercel / Cloudflare Pages deployment)
-- **Interactive Interview Mode**:
-  - Direct Entry: `http://localhost:5173/?mode=interview`
+- **GitHub Repository**: [https://github.com/mk-knight23/dct-ai-revenue-engine](https://github.com/mk-knight23/dct-ai-revenue-engine)
+- **Live Vercel Production URL**: [https://command-center-eta-tan.vercel.app](https://command-center-eta-tan.vercel.app)
+- **Production Alias URL**: [https://command-center-o2hirt2i4-mkknights-projects.vercel.app](https://command-center-o2hirt2i4-mkknights-projects.vercel.app)
+- **Local Interactive URL**: `http://localhost:5173`
+- **Interactive Interview Mode**: `https://command-center-eta-tan.vercel.app/?mode=interview`
 
 ---
 

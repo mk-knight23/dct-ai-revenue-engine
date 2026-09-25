@@ -2,7 +2,10 @@
 
 > **AI-Native Client Acquisition, Sales Automation & Digital Transformation for the UAE & GCC Market**  
 > Prepared for **Adil & The Dream Come True Executive Leadership Team**  
-> Architected & Built by **Musharraf Kazi** (*AI Solutions Architect & Commercial Systems Lead*)
+> Architected & Built by **Musharraf Kazi** (*AI Solutions Architect & Commercial Systems Lead*)  
+> 
+> 🌐 **Live Web Application**: [https://command-center-eta-tan.vercel.app](https://command-center-eta-tan.vercel.app)  
+> 🐙 **GitHub Repository**: [https://github.com/mk-knight23/dct-ai-revenue-engine](https://github.com/mk-knight23/dct-ai-revenue-engine)  
 
 ---
 
