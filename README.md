@@ -1,3 +1,5 @@
+![dct-ai-revenue-engine — project banner](assets/banner.svg)
+
 # Dream Come True (DCT) — AI Revenue Engine & Commercial Transformation Suite
 
 > **AI-Native Client Acquisition, Sales Automation & Digital Transformation for the UAE & GCC Market**  
